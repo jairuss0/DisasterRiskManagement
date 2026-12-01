@@ -1,0 +1,8 @@
+# This folder holds the Playwright QA test suite, not part of the web app.
+# It sits inside the Laragon web root, so block all web access to it.
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Deny from all
+</IfModule>

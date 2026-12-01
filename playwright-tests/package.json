@@ -1,0 +1,38 @@
+{
+  "name": "playwright-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript automated tests for the Cloud-Based Disaster and Risk Detection System - South Caloocan",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed --project=chromium",
+    "test:ui": "playwright test --ui",
+    "test:list": "playwright test --list",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:api": "playwright test --project=api",
+    "test:auth": "playwright test tests/01-auth",
+    "test:map": "playwright test tests/02-public-risk-map",
+    "test:incident": "playwright test tests/03-incident-reporting",
+    "test:moderation": "playwright test tests/04-moderation",
+    "test:data": "playwright test tests/05-data-management",
+    "test:dashboard": "playwright test tests/06-dashboard",
+    "test:reports": "playwright test tests/07-reports-export",
+    "test:users": "playwright test tests/08-user-management",
+    "test:notifications": "playwright test tests/09-notifications",
+    "test:audit": "playwright test tests/10-audit-log",
+    "test:hotspots": "playwright test tests/11-hotspot-detection",
+    "test:forecast": "playwright test tests/12-predictive-forecast",
+    "test:cases": "playwright test tests/13-reported-cases",
+    "test:integration": "playwright test tests/integration",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.48.2",
+    "@types/node": "20.17.6",
+    "dotenv": "16.4.5",
+    "typescript": "5.6.3"
+  }
+}
